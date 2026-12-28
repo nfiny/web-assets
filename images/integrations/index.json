@@ -1,0 +1,1109 @@
+[
+  {
+    "slug": "anaplan",
+    "name": "Anaplan",
+    "category": "Planning",
+    "aliases": [
+      "anaplan"
+    ],
+    "icon": "anaplan/icon.svg",
+    "logo": "anaplan/logo.svg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anaplan_logo.svg",
+    "licenceNote": "Wikimedia Commons, marked public domain (text/simple shapes). Trademark still belongs to its owner."
+  },
+  {
+    "slug": "salesforce",
+    "name": "Salesforce",
+    "category": "CRM",
+    "aliases": [
+      "salesforce",
+      "sfdc"
+    ],
+    "matchWholeWord": true,
+    "icon": "salesforce/icon.svg",
+    "logo": "salesforce/logo.svg",
+    "source": "gilbarbara/logos",
+    "sourceUrl": "https://github.com/gilbarbara/logos/blob/main/logos/salesforce.svg",
+    "licenceNote": "gilbarbara/logos collection, files CC0. Trademark belongs to its owner."
+  },
+  {
+    "slug": "hubspot",
+    "name": "HubSpot",
+    "category": "CRM",
+    "aliases": [
+      "hubspot"
+    ],
+    "icon": "hubspot/icon.svg",
+    "logo": "hubspot/logo.svg",
+    "source": "gilbarbara/logos",
+    "sourceUrl": "https://github.com/gilbarbara/logos/blob/main/logos/hubspot.svg",
+    "iconSource": "Simple Icons",
+    "iconSourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/hubspot.svg",
+    "licenceNote": "gilbarbara/logos collection, files CC0. Trademark belongs to its owner. Icon: Simple Icons, CC0; filled here with the brand colour. Trademark belongs to its owner."
+  },
+  {
+    "slug": "dynamics-365",
+    "name": "Microsoft Dynamics 365",
+    "category": "CRM",
+    "aliases": [
+      "dynamics 365",
+      "dynamics365",
+      "dynamics crm",
+      "d365"
+    ],
+    "matchWholeWord": true,
+    "icon": "dynamics-365/icon.svg",
+    "logo": "dynamics-365/logo.svg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Microsoft_Dynamics_365_Logo_(2021%E2%80%93present).svg",
+    "licenceNote": "Wikimedia Commons, marked public domain (text/simple shapes). Trademark still belongs to its owner. Follow Microsoft trademark and brand guidelines."
+  },
+  {
+    "slug": "sap",
+    "name": "SAP",
+    "category": "ERP and finance",
+    "aliases": [
+      "sap",
+      "s/4hana",
+      "s4hana",
+      "sap s/4hana",
+      "sap business bydesign",
+      "business bydesign",
+      "sap ecc"
+    ],
+    "matchWholeWord": true,
+    "icon": "sap/icon.svg",
+    "logo": "sap/logo.svg",
+    "source": "gilbarbara/logos",
+    "sourceUrl": "https://github.com/gilbarbara/logos/blob/main/logos/sap.svg",
+    "licenceNote": "gilbarbara/logos collection, files CC0. Trademark belongs to its owner."
+  },
+  {
+    "slug": "oracle",
+    "name": "Oracle",
+    "category": "ERP and finance",
+    "aliases": [
+      "oracle"
+    ],
+    "matchWholeWord": true,
+    "icon": "oracle/icon.svg",
+    "logo": "oracle/logo.svg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oracle_logo.svg",
+    "iconSource": "VectorLogoZone",
+    "iconSourceUrl": "https://www.vectorlogo.zone/logos/oracle/oracle-icon.svg",
+    "licenceNote": "Wikimedia Commons, marked public domain (text/simple shapes). Trademark still belongs to its owner. Icon: VectorLogoZone copy of the Oracle mark, refilled with the red of the current Oracle wordmark. No licence is granted; Oracle restricts third-party logo use."
+  },
+  {
+    "slug": "netsuite",
+    "name": "Oracle NetSuite",
+    "category": "ERP and finance",
+    "aliases": [
+      "netsuite"
+    ],
+    "icon": "netsuite/icon.png",
+    "logo": "netsuite/logo.png",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2024_NetSuite_logo.png",
+    "iconSource": "Apple App Store",
+    "iconSourceUrl": "https://apps.apple.com/au/app/id1449263734",
+    "licenceNote": "Wikimedia Commons, marked public domain (text/simple shapes). Trademark still belongs to its owner. Icon: Icon is the owner's own app icon from its App Store listing. No licence is granted; use only to identify the system."
+  },
+  {
+    "slug": "dynamics-365-business-central",
+    "name": "Microsoft Dynamics 365 Business Central",
+    "category": "ERP and finance",
+    "aliases": [
+      "business central",
+      "d365 bc"
+    ],
+    "matchWholeWord": true,
+    "logoIsMarkOnly": true,
+    "icon": "dynamics-365-business-central/icon.svg",
+    "logo": "dynamics-365-business-central/logo.svg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dynamics_365_Business_Central_logo.svg",
+    "licenceNote": "Wikimedia Commons, marked public domain (text/simple shapes). Trademark still belongs to its owner. Follow Microsoft trademark and brand guidelines."
+  },
+  {
+    "slug": "sage",
+    "name": "Sage",
+    "category": "ERP and finance",
+    "aliases": [
+      "sage 50",
+      "sage 100",
+      "sage 200",
+      "sage 300",
+      "sage x3",
+      "sage accounting"
+    ],
+    "matchWholeWord": true,
+    "icon": "sage/icon.svg",
+    "logo": "sage/logo.svg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sage-logo_svg.svg",
+    "licenceNote": "Wikimedia Commons, marked public domain (text/simple shapes). Trademark still belongs to its owner."
+  },
+  {
+    "slug": "sage-intacct",
+    "name": "Sage Intacct",
+    "category": "ERP and finance",
+    "aliases": [
+      "intacct",
+      "sage intacct"
+    ],
+    "matchWholeWord": true,
+    "icon": "sage-intacct/icon.svg",
+    "logo": "sage-intacct/logo.svg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sage-logo_svg.svg",
+    "licenceNote": "Wikimedia Commons, marked public domain (text/simple shapes). Trademark still belongs to its owner. Sage Intacct has no separate reachable mark; the parent Sage mark is used."
+  },
+  {
+    "slug": "xero",
+    "name": "Xero",
+    "category": "ERP and finance",
+    "aliases": [
+      "xero"
+    ],
+    "matchWholeWord": true,
+    "icon": "xero/icon.svg",
+    "logo": "xero/logo.svg",
+    "source": "gilbarbara/logos",
+    "sourceUrl": "https://github.com/gilbarbara/logos/blob/main/logos/xero.svg",
+    "iconSource": "Vendor website",
+    "iconSourceUrl": "https://www.xero.com/content/dam/xero/pilot-images/admin/icons/favicon/favicon.svg",
+    "licenceNote": "gilbarbara/logos collection, files CC0. Trademark belongs to its owner. Icon: Taken from the owner's own website. No licence is granted; use only to identify the system."
+  },
+  {
+    "slug": "quickbooks",
+    "name": "QuickBooks",
+    "category": "ERP and finance",
+    "aliases": [
+      "quickbooks",
+      "qbo"
+    ],
+    "matchWholeWord": true,
+    "icon": "quickbooks/icon.svg",
+    "logo": "quickbooks/logo.svg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Intuit_QuickBooks_logo.svg",
+    "iconSource": "Simple Icons",
+    "iconSourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/quickbooks.svg",
+    "licenceNote": "Wikimedia Commons, marked public domain (text/simple shapes). Trademark still belongs to its owner. Icon: Simple Icons, CC0; filled here with the brand colour. Trademark belongs to its owner."
+  },
+  {
+    "slug": "myob",
+    "name": "MYOB",
+    "category": "ERP and finance",
+    "aliases": [
+      "myob"
+    ],
+    "matchWholeWord": true,
+    "icon": "myob/icon.png",
+    "logo": "myob/logo.svg",
+    "source": "Vendor website",
+    "sourceUrl": "https://www.myob.com/au",
+    "iconSource": "Vendor website",
+    "iconSourceUrl": "https://www.myob.com/favicons/sme/apple-touch-icon.png",
+    "licenceNote": "Taken from the owner's own website. No licence is granted; use only to identify the system. Wordmark from the site header, filled with the purple of MYOB's own purple logo file."
+  },
+  {
+    "slug": "workday",
+    "name": "Workday",
+    "category": "ERP and finance",
+    "aliases": [
+      "workday hcm",
+      "workday financials",
+      "workday payroll",
+      "workday adaptive",
+      "workday report",
+      "from workday"
+    ],
+    "matchWholeWord": true,
+    "icon": "workday/icon.png",
+    "logo": "workday/logo.svg",
+    "source": "Vendor website",
+    "sourceUrl": "https://www.workday.com/content/dam/web/zz/images/logos/workday/workday-logo.svg",
+    "iconSource": "Apple App Store",
+    "iconSourceUrl": "https://apps.apple.com/au/app/id316800034",
+    "licenceNote": "Taken from the owner's own website. No licence is granted; use only to identify the system. Icon: Icon is the owner's own app icon from its App Store listing. No licence is granted; use only to identify the system."
+  },
+  {
+    "slug": "infor",
+    "name": "Infor",
+    "category": "ERP and finance",
+    "aliases": [
+      "infor",
+      "sunsystems",
+      "cloudsuite"
+    ],
+    "matchWholeWord": true,
+    "logoIsMarkOnly": true,
+    "icon": "infor/icon.png",
+    "logo": "infor/logo.png",
+    "source": "Vendor website",
+    "sourceUrl": "https://www.infor.com/logo-infor.png",
+    "licenceNote": "Taken from the owner's own website. No licence is granted; use only to identify the system."
+  },
+  {
+    "slug": "epicor",
+    "name": "Epicor",
+    "category": "ERP and finance",
+    "aliases": [
+      "epicor"
+    ],
+    "icon": "epicor/icon.png",
+    "logo": "epicor/logo.svg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Epicor-logo.svg",
+    "iconSource": "Vendor website",
+    "iconSourceUrl": "https://www.epicor.com/static/images/apple-touch-icon.png",
+    "licenceNote": "Wikimedia Commons, marked public domain (text/simple shapes). Trademark still belongs to its owner. Icon: Taken from the owner's own website. No licence is granted; use only to identify the system."
+  },
+  {
+    "slug": "unit4",
+    "name": "Unit4",
+    "category": "ERP and finance",
+    "aliases": [
+      "unit4",
+      "agresso"
+    ],
+    "matchWholeWord": true,
+    "icon": "unit4/icon.png",
+    "logo": "unit4/logo.png",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Unit4_LogoLockup_RGB_Final.jpg",
+    "iconSource": "Unit4 GitHub organisation avatar",
+    "iconSourceUrl": "https://github.com/unit4",
+    "licenceNote": "Wikimedia Commons, CC BY-SA 4.0 (attribute the uploader, share alike). Changed here: tagline cropped off, white background made transparent. Icon: Avatar of the Unit4 GitHub organisation (not marked verified). No licence is granted."
+  },
+  {
+    "slug": "certinia",
+    "name": "Certinia",
+    "category": "ERP and finance",
+    "aliases": [
+      "certinia",
+      "financialforce"
+    ],
+    "icon": "certinia/icon.svg",
+    "logo": "certinia/logo.svg",
+    "source": "Vendor website",
+    "sourceUrl": "https://assets.certinia.com/images/Zz1jOTFkMjBjZTc0NjkxMWYwYmU1ZmIyZGVlMThhYjBhNw==",
+    "iconSource": "Vendor website",
+    "iconSourceUrl": "https://www.certinia.com/static/icons/Favicon.svg",
+    "licenceNote": "Taken from the owner's own website. No licence is granted; use only to identify the system."
+  },
+  {
+    "slug": "coupa",
+    "name": "Coupa",
+    "category": "ERP and finance",
+    "aliases": [
+      "coupa"
+    ],
+    "matchWholeWord": true,
+    "logoIsMarkOnly": true,
+    "icon": "coupa/icon.png",
+    "logo": "coupa/logo.png",
+    "source": "Coupa verified GitHub organisation avatar",
+    "sourceUrl": "https://github.com/coupa",
+    "licenceNote": "Avatar of the verified Coupa GitHub organisation. No licence is granted. Symbol only: no official wordmark could be sourced."
+  },
+  {
+    "slug": "concur",
+    "name": "SAP Concur",
+    "category": "ERP and finance",
+    "aliases": [
+      "sap concur",
+      "concur expense",
+      "concur expenses",
+      "concur travel",
+      "concur invoice"
+    ],
+    "matchWholeWord": true,
+    "logoIsMarkOnly": true,
+    "icon": "concur/icon.png",
+    "logo": "concur/logo.png",
+    "source": "Apple App Store",
+    "sourceUrl": "https://apps.apple.com/au/app/id335023774",
+    "licenceNote": "Icon is the owner's own app icon from its App Store listing. No licence is granted; use only to identify the system. Symbol only: no current official wordmark could be sourced."
+  },
+  {
+    "slug": "technologyone",
+    "name": "TechnologyOne",
+    "category": "ERP and finance",
+    "aliases": [
+      "technologyone",
+      "technology one",
+      "techone",
+      "technology1",
+      "ci anywhere"
+    ],
+    "matchWholeWord": true,
+    "icon": "technologyone/icon.png",
+    "logo": "technologyone/logo.png",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:TechnologyOne_Logo.png",
+    "iconSource": "Apple App Store",
+    "iconSourceUrl": "https://apps.apple.com/au/app/id6742807399",
+    "licenceNote": "Wikimedia Commons, marked public domain (text/simple shapes). Trademark still belongs to its owner. Icon: Icon is the owner's own app icon from its App Store listing. No licence is granted; use only to identify the system."
+  },
+  {
+    "slug": "pronto-xi",
+    "name": "Pronto Xi",
+    "category": "ERP and finance",
+    "aliases": [
+      "pronto xi",
+      "prontoxi",
+      "pronto software"
+    ],
+    "matchWholeWord": true,
+    "icon": "pronto-xi/icon.svg",
+    "logo": "pronto-xi/logo.svg",
+    "source": "Vendor website",
+    "sourceUrl": "https://www.pronto.net/wp-content/uploads/2021/12/Pronto-Logo-SVG.svg",
+    "licenceNote": "Taken from the owner's own website. No licence is granted; use only to identify the system."
+  },
+  {
+    "slug": "employment-hero",
+    "name": "Employment Hero",
+    "category": "HR and payroll",
+    "aliases": [
+      "employment hero",
+      "keypay"
+    ],
+    "matchWholeWord": true,
+    "icon": "employment-hero/icon.png",
+    "logo": "employment-hero/logo.svg",
+    "source": "Vendor website",
+    "sourceUrl": "https://employmenthero.com/wp-content/themes/employmentherocom2025/assets/images/eh-logo-white-text.svg",
+    "iconSource": "Vendor website",
+    "iconSourceUrl": "https://employmenthero.com/wp-content/uploads/2025/08/cropped-EH_Favicon-LightViolet-270x270.png",
+    "licenceNote": "Taken from the owner's own website. No licence is granted; use only to identify the system. White wordmark refilled with the near-black of the dark logo on the same site."
+  },
+  {
+    "slug": "bamboohr",
+    "name": "BambooHR",
+    "category": "HR and payroll",
+    "aliases": [
+      "bamboohr",
+      "bamboo hr"
+    ],
+    "matchWholeWord": true,
+    "icon": "bamboohr/icon.png",
+    "logo": "bamboohr/logo.svg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:BambooHR_logo.svg",
+    "iconSource": "Apple App Store",
+    "iconSourceUrl": "https://apps.apple.com/au/app/id587244049",
+    "licenceNote": "Wikimedia Commons, marked public domain (text/simple shapes). Trademark still belongs to its owner. Icon: Icon is the owner's own app icon from its App Store listing. No licence is granted; use only to identify the system."
+  },
+  {
+    "slug": "adp",
+    "name": "ADP",
+    "category": "HR and payroll",
+    "aliases": [
+      "adp"
+    ],
+    "matchWholeWord": true,
+    "icon": "adp/icon.svg",
+    "logo": "adp/logo.svg",
+    "source": "Vendor website",
+    "sourceUrl": "https://www.adp.com/-/media/adp2025/ui/logo-adp.svg",
+    "licenceNote": "Taken from the owner's own website. No licence is granted; use only to identify the system."
+  },
+  {
+    "slug": "ukg",
+    "name": "UKG",
+    "category": "HR and payroll",
+    "aliases": [
+      "ukg",
+      "ukg pro",
+      "ukg ready",
+      "ultipro",
+      "kronos"
+    ],
+    "matchWholeWord": true,
+    "icon": "ukg/icon.svg",
+    "logo": "ukg/logo.svg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:UKG_logo.svg",
+    "licenceNote": "Wikimedia Commons, marked public domain (text/simple shapes). Trademark still belongs to its owner."
+  },
+  {
+    "slug": "deputy",
+    "name": "Deputy",
+    "category": "HR and payroll",
+    "aliases": [
+      "deputy roster",
+      "deputy rosters",
+      "deputy timesheet",
+      "deputy timesheets",
+      "from deputy"
+    ],
+    "matchWholeWord": true,
+    "icon": "deputy/icon.svg",
+    "logo": "deputy/logo.svg",
+    "source": "Vendor website",
+    "sourceUrl": "https://www.deputy.com/",
+    "iconSource": "Vendor website",
+    "iconSourceUrl": "https://www.deputy.com/g-assets/icons/icon-deputy-logo-mark.svg",
+    "licenceNote": "Taken from the owner's own website. No licence is granted; use only to identify the system."
+  },
+  {
+    "slug": "dayforce",
+    "name": "Dayforce",
+    "category": "HR and payroll",
+    "aliases": [
+      "dayforce",
+      "ceridian"
+    ],
+    "icon": "dayforce/icon.png",
+    "logo": "dayforce/logo.svg",
+    "source": "Vendor website",
+    "sourceUrl": "https://www.dayforce.com/images/dayforce-logo.svg",
+    "iconSource": "Apple App Store",
+    "iconSourceUrl": "https://apps.apple.com/au/app/id456073226",
+    "licenceNote": "Taken from the owner's own website. No licence is granted; use only to identify the system. Icon: Icon is the owner's own app icon from its App Store listing. No licence is granted; use only to identify the system."
+  },
+  {
+    "slug": "ichris",
+    "name": "iCHRIS (Frontier Software)",
+    "category": "HR and payroll",
+    "aliases": [
+      "ichris",
+      "chris21",
+      "frontier software"
+    ],
+    "matchWholeWord": true,
+    "icon": "ichris/icon.png",
+    "logo": "ichris/logo.svg",
+    "source": "Vendor website",
+    "sourceUrl": "https://au.frontiersoftware.com/themes/custom/frontier/images/frs-logo.svg",
+    "iconSource": "Vendor website",
+    "iconSourceUrl": "https://au.frontiersoftware.com/themes/custom/frontier/favicons/apple-touch-icon.png",
+    "licenceNote": "Taken from the owner's own website. No licence is granted; use only to identify the system. Icon is the iCHRIS product mark; logo is the Frontier Software company logo with its tagline cropped off."
+  },
+  {
+    "slug": "snowflake",
+    "name": "Snowflake",
+    "category": "Data platforms",
+    "aliases": [
+      "snowflake"
+    ],
+    "matchWholeWord": true,
+    "icon": "snowflake/icon.svg",
+    "logo": "snowflake/logo.svg",
+    "source": "gilbarbara/logos",
+    "sourceUrl": "https://github.com/gilbarbara/logos/blob/main/logos/snowflake.svg",
+    "iconSource": "gilbarbara/logos",
+    "iconSourceUrl": "https://github.com/gilbarbara/logos/blob/main/logos/snowflake-icon.svg",
+    "licenceNote": "gilbarbara/logos collection, files CC0. Trademark belongs to its owner."
+  },
+  {
+    "slug": "databricks",
+    "name": "Databricks",
+    "category": "Data platforms",
+    "aliases": [
+      "databricks"
+    ],
+    "icon": "databricks/icon.svg",
+    "logo": "databricks/logo.svg",
+    "source": "gilbarbara/logos",
+    "sourceUrl": "https://github.com/gilbarbara/logos/blob/main/logos/databricks.svg",
+    "iconSource": "gilbarbara/logos",
+    "iconSourceUrl": "https://github.com/gilbarbara/logos/blob/main/logos/databricks-icon.svg",
+    "licenceNote": "gilbarbara/logos collection, files CC0. Trademark belongs to its owner."
+  },
+  {
+    "slug": "bigquery",
+    "name": "Google BigQuery",
+    "category": "Data platforms",
+    "aliases": [
+      "bigquery",
+      "big query"
+    ],
+    "matchWholeWord": true,
+    "logoIsMarkOnly": true,
+    "icon": "bigquery/icon.svg",
+    "logo": "bigquery/logo.svg",
+    "source": "Simple Icons",
+    "sourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/googlebigquery.svg",
+    "licenceNote": "Simple Icons, CC0; filled here with the brand colour. Trademark belongs to its owner. Google brand guidelines apply; do not alter."
+  },
+  {
+    "slug": "redshift",
+    "name": "Amazon Redshift",
+    "category": "Data platforms",
+    "aliases": [
+      "redshift"
+    ],
+    "matchWholeWord": true,
+    "logoIsMarkOnly": true,
+    "icon": "redshift/icon.svg",
+    "logo": "redshift/logo.svg",
+    "source": "gilbarbara/logos",
+    "sourceUrl": "https://github.com/gilbarbara/logos/blob/main/logos/aws-redshift.svg",
+    "licenceNote": "gilbarbara/logos collection, files CC0. Trademark belongs to its owner. AWS trademark guidelines restrict use of its service icons and logo."
+  },
+  {
+    "slug": "azure",
+    "name": "Microsoft Azure",
+    "category": "Data platforms",
+    "aliases": [
+      "azure"
+    ],
+    "matchWholeWord": true,
+    "logoIsMarkOnly": true,
+    "icon": "azure/icon.svg",
+    "logo": "azure/logo.svg",
+    "source": "gilbarbara/logos",
+    "sourceUrl": "https://github.com/gilbarbara/logos/blob/main/logos/microsoft-azure.svg",
+    "licenceNote": "gilbarbara/logos collection, files CC0. Trademark belongs to its owner. Follow Microsoft trademark and brand guidelines."
+  },
+  {
+    "slug": "fabric",
+    "name": "Microsoft Fabric",
+    "category": "Data platforms",
+    "aliases": [
+      "microsoft fabric",
+      "ms fabric",
+      "onelake"
+    ],
+    "matchWholeWord": true,
+    "logoIsMarkOnly": true,
+    "icon": "fabric/icon.svg",
+    "logo": "fabric/logo.svg",
+    "source": "Microsoft @fabric-msft/svg-icons",
+    "sourceUrl": "https://unpkg.com/@fabric-msft/svg-icons@13.0.0/svg/fabric_48_color.svg",
+    "licenceNote": "Microsoft's own icon package (MIT code licence; the mark remains a Microsoft trademark). Follow Microsoft trademark and brand guidelines."
+  },
+  {
+    "slug": "postgresql",
+    "name": "PostgreSQL",
+    "category": "Data platforms",
+    "aliases": [
+      "postgresql",
+      "postgres"
+    ],
+    "logoIsMarkOnly": true,
+    "icon": "postgresql/icon.svg",
+    "logo": "postgresql/logo.svg",
+    "source": "gilbarbara/logos",
+    "sourceUrl": "https://github.com/gilbarbara/logos/blob/main/logos/postgresql.svg",
+    "licenceNote": "gilbarbara/logos collection, files CC0. Trademark belongs to its owner. PostgreSQL name and elephant are trademarks of the PostgreSQL Community Association of Canada."
+  },
+  {
+    "slug": "mysql",
+    "name": "MySQL",
+    "category": "Data platforms",
+    "aliases": [
+      "mysql"
+    ],
+    "icon": "mysql/icon.svg",
+    "logo": "mysql/logo.svg",
+    "source": "gilbarbara/logos",
+    "sourceUrl": "https://github.com/gilbarbara/logos/blob/main/logos/mysql.svg",
+    "iconSource": "gilbarbara/logos",
+    "iconSourceUrl": "https://github.com/gilbarbara/logos/blob/main/logos/mysql-icon.svg",
+    "licenceNote": "gilbarbara/logos collection, files CC0. Trademark belongs to its owner. Oracle restricts third-party use of the MySQL logo."
+  },
+  {
+    "slug": "sql-server",
+    "name": "Microsoft SQL Server",
+    "category": "Data platforms",
+    "aliases": [
+      "sql server",
+      "mssql",
+      "ms sql",
+      "sqlserver"
+    ],
+    "matchWholeWord": true,
+    "logoIsMarkOnly": true,
+    "icon": "sql-server/icon.svg",
+    "logo": "sql-server/logo.svg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Microsoft_SQL_Server_2025_icon.svg",
+    "licenceNote": "Wikimedia Commons, marked public domain (text/simple shapes). Trademark still belongs to its owner. Follow Microsoft trademark and brand guidelines."
+  },
+  {
+    "slug": "mongodb",
+    "name": "MongoDB",
+    "category": "Data platforms",
+    "aliases": [
+      "mongodb",
+      "mongo db"
+    ],
+    "matchWholeWord": true,
+    "icon": "mongodb/icon.svg",
+    "logo": "mongodb/logo.svg",
+    "source": "gilbarbara/logos",
+    "sourceUrl": "https://github.com/gilbarbara/logos/blob/main/logos/mongodb.svg",
+    "iconSource": "gilbarbara/logos",
+    "iconSourceUrl": "https://github.com/gilbarbara/logos/blob/main/logos/mongodb-icon.svg",
+    "licenceNote": "gilbarbara/logos collection, files CC0. Trademark belongs to its owner."
+  },
+  {
+    "slug": "amazon-s3",
+    "name": "Amazon S3",
+    "category": "Storage and files",
+    "aliases": [
+      "amazon s3",
+      "aws s3",
+      "s3 bucket",
+      "from s3",
+      "to s3"
+    ],
+    "matchWholeWord": true,
+    "logoIsMarkOnly": true,
+    "icon": "amazon-s3/icon.svg",
+    "logo": "amazon-s3/logo.svg",
+    "source": "gilbarbara/logos",
+    "sourceUrl": "https://github.com/gilbarbara/logos/blob/main/logos/aws-s3.svg",
+    "licenceNote": "gilbarbara/logos collection, files CC0. Trademark belongs to its owner. AWS trademark guidelines restrict use of its service icons and logo."
+  },
+  {
+    "slug": "aws",
+    "name": "Amazon Web Services",
+    "category": "Storage and files",
+    "aliases": [
+      "aws",
+      "amazon web services"
+    ],
+    "matchWholeWord": true,
+    "icon": "aws/icon.svg",
+    "logo": "aws/logo.svg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amazon_Web_Services_2025.svg",
+    "licenceNote": "Wikimedia Commons, marked public domain (text/simple shapes). Trademark still belongs to its owner. AWS trademark guidelines restrict use of its service icons and logo."
+  },
+  {
+    "slug": "google-cloud",
+    "name": "Google Cloud",
+    "category": "Storage and files",
+    "aliases": [
+      "google cloud",
+      "google cloud storage",
+      "gcp"
+    ],
+    "matchWholeWord": true,
+    "icon": "google-cloud/icon.png",
+    "logo": "google-cloud/logo.svg",
+    "source": "Vendor website",
+    "sourceUrl": "https://www.gstatic.com/cgc/google-cloud-logo-fullcolor.svg",
+    "iconSource": "Vendor website",
+    "iconSourceUrl": "https://www.gstatic.com/cgc/super_cloud_gradient.png",
+    "licenceNote": "Taken from the owner's own website. No licence is granted; use only to identify the system. Google brand guidelines apply; do not alter."
+  },
+  {
+    "slug": "azure-blob-storage",
+    "name": "Azure Blob Storage",
+    "category": "Storage and files",
+    "aliases": [
+      "azure blob",
+      "blob storage",
+      "azure storage"
+    ],
+    "matchWholeWord": true,
+    "logoIsMarkOnly": true,
+    "icon": "azure-blob-storage/icon.svg",
+    "logo": "azure-blob-storage/logo.svg",
+    "source": "Vendor website",
+    "sourceUrl": "https://learn.microsoft.com/en-us/azure/media/index/storage-accounts.svg",
+    "licenceNote": "Taken from the owner's own website. No licence is granted; use only to identify the system. Follow Microsoft trademark and brand guidelines. This is the Azure storage account icon; no separate Blob icon was reachable."
+  },
+  {
+    "slug": "sftp",
+    "name": "SFTP",
+    "category": "Storage and files",
+    "aliases": [
+      "sftp"
+    ],
+    "matchWholeWord": true,
+    "icon": "sftp/icon.svg",
+    "logo": "sftp/logo.svg",
+    "source": "Drawn for this repo",
+    "sourceUrl": "",
+    "licenceNote": "Generic glyph drawn for this repo. No third-party mark."
+  },
+  {
+    "slug": "sharepoint",
+    "name": "Microsoft SharePoint",
+    "category": "Storage and files",
+    "aliases": [
+      "sharepoint"
+    ],
+    "logoIsMarkOnly": true,
+    "icon": "sharepoint/icon.svg",
+    "logo": "sharepoint/logo.svg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Microsoft_Office_SharePoint_(2025%E2%80%93present).svg",
+    "licenceNote": "Wikimedia Commons, marked public domain (text/simple shapes). Trademark still belongs to its owner. Follow Microsoft trademark and brand guidelines."
+  },
+  {
+    "slug": "onedrive",
+    "name": "Microsoft OneDrive",
+    "category": "Storage and files",
+    "aliases": [
+      "onedrive"
+    ],
+    "logoIsMarkOnly": true,
+    "icon": "onedrive/icon.svg",
+    "logo": "onedrive/logo.svg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Microsoft_OneDrive_Icon_(2025_-_present).svg",
+    "licenceNote": "Wikimedia Commons, marked public domain (text/simple shapes). Trademark still belongs to its owner. Follow Microsoft trademark and brand guidelines."
+  },
+  {
+    "slug": "google-drive",
+    "name": "Google Drive",
+    "category": "Storage and files",
+    "aliases": [
+      "google drive",
+      "gdrive"
+    ],
+    "matchWholeWord": true,
+    "logoIsMarkOnly": true,
+    "icon": "google-drive/icon.svg",
+    "logo": "google-drive/logo.svg",
+    "source": "Vendor website",
+    "sourceUrl": "https://www.gstatic.com/images/branding/productlogos/drive_2026/v2/web/192px.svg",
+    "licenceNote": "Taken from the owner's own website. No licence is granted; use only to identify the system. Google brand guidelines apply; do not alter."
+  },
+  {
+    "slug": "dropbox",
+    "name": "Dropbox",
+    "category": "Storage and files",
+    "aliases": [
+      "dropbox"
+    ],
+    "icon": "dropbox/icon.svg",
+    "logo": "dropbox/logo.svg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dropbox_logo_2017.svg",
+    "iconSource": "gilbarbara/logos",
+    "iconSourceUrl": "https://github.com/gilbarbara/logos/blob/main/logos/dropbox.svg",
+    "licenceNote": "Wikimedia Commons, marked public domain (text/simple shapes). Trademark still belongs to its owner. Icon: gilbarbara/logos collection, files CC0. Trademark belongs to its owner."
+  },
+  {
+    "slug": "box",
+    "name": "Box",
+    "category": "Storage and files",
+    "aliases": [
+      "box.com",
+      "box drive"
+    ],
+    "matchWholeWord": true,
+    "icon": "box/icon.svg",
+    "logo": "box/logo.svg",
+    "source": "gilbarbara/logos",
+    "sourceUrl": "https://github.com/gilbarbara/logos/blob/main/logos/box.svg",
+    "licenceNote": "gilbarbara/logos collection, files CC0. Trademark belongs to its owner."
+  },
+  {
+    "slug": "excel",
+    "name": "Microsoft Excel",
+    "category": "Storage and files",
+    "aliases": [
+      "excel",
+      "xlsx",
+      "xls"
+    ],
+    "matchWholeWord": true,
+    "logoIsMarkOnly": true,
+    "icon": "excel/icon.svg",
+    "logo": "excel/logo.svg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Microsoft_Office_Excel_(2025%E2%80%93present).svg",
+    "licenceNote": "Wikimedia Commons, marked public domain (text/simple shapes). Trademark still belongs to its owner. Follow Microsoft trademark and brand guidelines."
+  },
+  {
+    "slug": "google-sheets",
+    "name": "Google Sheets",
+    "category": "Storage and files",
+    "aliases": [
+      "google sheets",
+      "google sheet",
+      "gsheet",
+      "gsheets"
+    ],
+    "matchWholeWord": true,
+    "logoIsMarkOnly": true,
+    "icon": "google-sheets/icon.svg",
+    "logo": "google-sheets/logo.svg",
+    "source": "Vendor website",
+    "sourceUrl": "https://www.gstatic.com/images/branding/productlogos/sheets_2026q3/v1/web/192px.svg",
+    "licenceNote": "Taken from the owner's own website. No licence is granted; use only to identify the system. Google brand guidelines apply; do not alter."
+  },
+  {
+    "slug": "csv",
+    "name": "CSV file",
+    "category": "Storage and files",
+    "aliases": [
+      "csv"
+    ],
+    "matchWholeWord": true,
+    "icon": "csv/icon.svg",
+    "logo": "csv/logo.svg",
+    "source": "Drawn for this repo",
+    "sourceUrl": "",
+    "licenceNote": "Generic glyph drawn for this repo. No third-party mark."
+  },
+  {
+    "slug": "power-bi",
+    "name": "Power BI",
+    "category": "BI",
+    "aliases": [
+      "power bi",
+      "powerbi"
+    ],
+    "matchWholeWord": true,
+    "logoIsMarkOnly": true,
+    "icon": "power-bi/icon.svg",
+    "logo": "power-bi/logo.svg",
+    "source": "Microsoft @fabric-msft/svg-icons",
+    "sourceUrl": "https://cdn.jsdelivr.net/npm/@fabric-msft/svg-icons@13.0.0/svg/power_bi_48_color.svg",
+    "licenceNote": "Microsoft's own icon package (MIT code licence; the mark remains a Microsoft trademark). Follow Microsoft trademark and brand guidelines."
+  },
+  {
+    "slug": "tableau",
+    "name": "Tableau",
+    "category": "BI",
+    "aliases": [
+      "tableau"
+    ],
+    "matchWholeWord": true,
+    "icon": "tableau/icon.svg",
+    "logo": "tableau/logo.svg",
+    "source": "gilbarbara/logos",
+    "sourceUrl": "https://github.com/gilbarbara/logos/blob/main/logos/tableau.svg",
+    "iconSource": "gilbarbara/logos",
+    "iconSourceUrl": "https://github.com/gilbarbara/logos/blob/main/logos/tableau-icon.svg",
+    "licenceNote": "gilbarbara/logos collection, files CC0. Trademark belongs to its owner."
+  },
+  {
+    "slug": "looker",
+    "name": "Looker",
+    "category": "BI",
+    "aliases": [
+      "looker"
+    ],
+    "matchWholeWord": true,
+    "icon": "looker/icon.svg",
+    "logo": "looker/logo.svg",
+    "source": "gilbarbara/logos",
+    "sourceUrl": "https://github.com/gilbarbara/logos/blob/main/logos/looker.svg",
+    "iconSource": "gilbarbara/logos",
+    "iconSourceUrl": "https://github.com/gilbarbara/logos/blob/main/logos/looker-icon.svg",
+    "licenceNote": "gilbarbara/logos collection, files CC0. Trademark belongs to its owner. Google brand guidelines apply; do not alter."
+  },
+  {
+    "slug": "shopify",
+    "name": "Shopify",
+    "category": "Commerce and payments",
+    "aliases": [
+      "shopify"
+    ],
+    "icon": "shopify/icon.svg",
+    "logo": "shopify/logo.svg",
+    "source": "Vendor website",
+    "sourceUrl": "https://www.shopify.com/brand-assets",
+    "licenceNote": "Taken from the owner's own website. No licence is granted; use only to identify the system. Shopify brand asset guidelines apply."
+  },
+  {
+    "slug": "woocommerce",
+    "name": "WooCommerce",
+    "category": "Commerce and payments",
+    "aliases": [
+      "woocommerce",
+      "woo commerce"
+    ],
+    "matchWholeWord": true,
+    "icon": "woocommerce/icon.svg",
+    "logo": "woocommerce/logo.svg",
+    "source": "gilbarbara/logos",
+    "sourceUrl": "https://github.com/gilbarbara/logos/blob/main/logos/woocommerce.svg",
+    "iconSource": "gilbarbara/logos",
+    "iconSourceUrl": "https://github.com/gilbarbara/logos/blob/main/logos/woocommerce-icon.svg",
+    "licenceNote": "gilbarbara/logos collection, files CC0. Trademark belongs to its owner."
+  },
+  {
+    "slug": "magento",
+    "name": "Magento / Adobe Commerce",
+    "category": "Commerce and payments",
+    "aliases": [
+      "magento",
+      "adobe commerce"
+    ],
+    "matchWholeWord": true,
+    "icon": "magento/icon.svg",
+    "logo": "magento/logo.svg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magento_Logo.svg",
+    "licenceNote": "Wikimedia Commons, marked public domain (text/simple shapes). Trademark still belongs to its owner."
+  },
+  {
+    "slug": "square",
+    "name": "Square",
+    "category": "Commerce and payments",
+    "aliases": [
+      "squareup",
+      "square pos",
+      "square payments",
+      "square terminal"
+    ],
+    "matchWholeWord": true,
+    "icon": "square/icon.svg",
+    "logo": "square/logo.svg",
+    "source": "Vendor website",
+    "sourceUrl": "https://squareup.com/au/en",
+    "iconSource": "Simple Icons",
+    "iconSourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/square.svg",
+    "licenceNote": "Taken from the owner's own website. No licence is granted; use only to identify the system. Icon: Simple Icons, CC0; filled here with the brand colour. Trademark belongs to its owner."
+  },
+  {
+    "slug": "stripe",
+    "name": "Stripe",
+    "category": "Commerce and payments",
+    "aliases": [
+      "stripe"
+    ],
+    "matchWholeWord": true,
+    "icon": "stripe/icon.svg",
+    "logo": "stripe/logo.svg",
+    "source": "gilbarbara/logos",
+    "sourceUrl": "https://github.com/gilbarbara/logos/blob/main/logos/stripe.svg",
+    "iconSource": "Simple Icons",
+    "iconSourceUrl": "https://github.com/simple-icons/simple-icons/blob/develop/icons/stripe.svg",
+    "licenceNote": "gilbarbara/logos collection, files CC0. Trademark belongs to its owner. Icon: Simple Icons, CC0; filled here with the brand colour. Trademark belongs to its owner."
+  },
+  {
+    "slug": "lightspeed",
+    "name": "Lightspeed",
+    "category": "Commerce and payments",
+    "aliases": [
+      "lightspeed"
+    ],
+    "matchWholeWord": true,
+    "icon": "lightspeed/icon.svg",
+    "logo": "lightspeed/logo.svg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lightspeed_Commerce_Logo.svg",
+    "iconSource": "Vendor website",
+    "iconSourceUrl": "https://www.lightspeedhq.com/favicon.svg",
+    "licenceNote": "Wikimedia Commons, marked public domain (text/simple shapes). Trademark still belongs to its owner. Icon: Taken from the owner's own website. No licence is granted; use only to identify the system."
+  },
+  {
+    "slug": "jira",
+    "name": "Jira",
+    "category": "Work tools",
+    "aliases": [
+      "jira"
+    ],
+    "matchWholeWord": true,
+    "icon": "jira/icon.svg",
+    "logo": "jira/logo.svg",
+    "source": "Vendor website",
+    "sourceUrl": "https://www.atlassian.com/software/jira",
+    "licenceNote": "Taken from the owner's own website. No licence is granted; use only to identify the system. Atlassian trademark guidelines apply."
+  },
+  {
+    "slug": "servicenow",
+    "name": "ServiceNow",
+    "category": "Work tools",
+    "aliases": [
+      "servicenow"
+    ],
+    "icon": "servicenow/icon.png",
+    "logo": "servicenow/logo.svg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:ServiceNow_logo.svg",
+    "iconSource": "Apple App Store",
+    "iconSourceUrl": "https://apps.apple.com/au/app/id1469616",
+    "licenceNote": "Wikimedia Commons, marked public domain (text/simple shapes). Trademark still belongs to its owner. Icon: Icon is the owner's own app icon from its App Store listing. No licence is granted; use only to identify the system."
+  },
+  {
+    "slug": "slack",
+    "name": "Slack",
+    "category": "Work tools",
+    "aliases": [
+      "slack channel",
+      "slack workspace",
+      "from slack"
+    ],
+    "matchWholeWord": true,
+    "icon": "slack/icon.svg",
+    "logo": "slack/logo.svg",
+    "source": "gilbarbara/logos",
+    "sourceUrl": "https://github.com/gilbarbara/logos/blob/main/logos/slack.svg",
+    "iconSource": "gilbarbara/logos",
+    "iconSourceUrl": "https://github.com/gilbarbara/logos/blob/main/logos/slack-icon.svg",
+    "licenceNote": "gilbarbara/logos collection, files CC0. Trademark belongs to its owner."
+  },
+  {
+    "slug": "microsoft-teams",
+    "name": "Microsoft Teams",
+    "category": "Work tools",
+    "aliases": [
+      "microsoft teams",
+      "ms teams"
+    ],
+    "matchWholeWord": true,
+    "logoIsMarkOnly": true,
+    "icon": "microsoft-teams/icon.svg",
+    "logo": "microsoft-teams/logo.svg",
+    "source": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Microsoft_Office_Teams_(2025%E2%80%93present).svg",
+    "licenceNote": "Wikimedia Commons, marked public domain (text/simple shapes). Trademark still belongs to its owner. Follow Microsoft trademark and brand guidelines."
+  },
+  {
+    "slug": "github",
+    "name": "GitHub",
+    "category": "Work tools",
+    "aliases": [
+      "github"
+    ],
+    "icon": "github/icon.svg",
+    "logo": "github/logo.svg",
+    "source": "gilbarbara/logos",
+    "sourceUrl": "https://github.com/gilbarbara/logos/blob/main/logos/github.svg",
+    "iconSource": "gilbarbara/logos",
+    "iconSourceUrl": "https://github.com/gilbarbara/logos/blob/main/logos/github-icon.svg",
+    "licenceNote": "gilbarbara/logos collection, files CC0. Trademark belongs to its owner. GitHub logo policy applies."
+  },
+  {
+    "slug": "monday",
+    "name": "monday.com",
+    "category": "Work tools",
+    "aliases": [
+      "monday.com",
+      "monday board",
+      "monday boards"
+    ],
+    "matchWholeWord": true,
+    "icon": "monday/icon.svg",
+    "logo": "monday/logo.svg",
+    "source": "gilbarbara/logos",
+    "sourceUrl": "https://github.com/gilbarbara/logos/blob/main/logos/monday.svg",
+    "iconSource": "gilbarbara/logos",
+    "iconSourceUrl": "https://github.com/gilbarbara/logos/blob/main/logos/monday-icon.svg",
+    "licenceNote": "gilbarbara/logos collection, files CC0. Trademark belongs to its owner."
+  },
+  {
+    "slug": "asana",
+    "name": "Asana",
+    "category": "Work tools",
+    "aliases": [
+      "asana"
+    ],
+    "matchWholeWord": true,
+    "icon": "asana/icon.svg",
+    "logo": "asana/logo.svg",
+    "source": "gilbarbara/logos",
+    "sourceUrl": "https://github.com/gilbarbara/logos/blob/main/logos/asana.svg",
+    "iconSource": "gilbarbara/logos",
+    "iconSourceUrl": "https://github.com/gilbarbara/logos/blob/main/logos/asana-icon.svg",
+    "licenceNote": "gilbarbara/logos collection, files CC0. Trademark belongs to its owner."
+  }
+]
